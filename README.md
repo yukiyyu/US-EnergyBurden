@@ -27,9 +27,11 @@ output/
   tables/
 ```
 
+The `Category` column in `data_dictionary.xlsx` groups the 26 predictors as in Table S2. `LST_HDD` and `LST_CDD` are used only for Table S3.
+
 | Notebook | Analysis and outputs |
 |---|---|
-| 01_XGB | Evaluate configurations in each of four seasons; select parameters, fit the overall and seasonal models; Figures 3 and S1 |
+| 01_XGB | Evaluate configurations in each of four seasons; select parameters, fit the overall and seasonal models; compare air-temperature-derived and LST-derived degree days (Table S3); Figures 3 and S1 |
 | 02_SHAP | Refit using the shared in-memory parameter selection; calculate SHAP and prediction-variance decomposition; Figures 4, 5, S2 and Tables S8–S9 |
 | 03_PDP | Refit using the selected parameters; calculate partial dependence and 1,000 bootstrap refits per season; Figure 6 |
 | 04_GXGB | Search all bandwidths from 30 to 200 in steps of 5 for the overall and four seasonal models; fit the selected local models; GXGB.csv and Table S5 |

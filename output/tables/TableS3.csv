@@ -1,0 +1,11 @@
+Model,Degree-day inputs,R2,RMSE (pp),MAPE (%)
+Overall,LST-derived,0.91,0.29,7.07
+Overall,Air-temperature-derived,0.91,0.29,6.92
+Spring,LST-derived,0.89,0.27,7.35
+Spring,Air-temperature-derived,0.89,0.26,7.25
+Summer,LST-derived,0.94,0.34,7.42
+Summer,Air-temperature-derived,0.94,0.33,7.43
+Fall,LST-derived,0.91,0.27,7.43
+Fall,Air-temperature-derived,0.91,0.27,7.39
+Winter,LST-derived,0.88,0.37,8.17
+Winter,Air-temperature-derived,0.88,0.37,8.12
