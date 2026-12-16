@@ -41,4 +41,6 @@ The `Category` column in `data_dictionary.xlsx` groups the 26 predictors as in T
 
 ## Map boundaries
 
-Boundary products are available from the [U.S. Census Bureau](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+For `05_Maps` and `06_Trends`, download the national county and state shapefiles from the [U.S. Census Bureau's TIGER/Line collection](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html). Choose a matching pair that covers the county GEOIDs in the samples.
+
+Extract both archives into `data/boundaries/` and keep each shapefile's companion files together. In `src/common.ipynb`, set `COUNTY_FILE` and `STATE_FILE` to match the extracted filenames. The default paths are `data/boundaries/county.shp` and `data/boundaries/state.shp`.
